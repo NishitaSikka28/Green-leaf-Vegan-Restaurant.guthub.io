@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Leaf - Vegan Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">🌿 Green Leaf</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#cart" class="cart-link">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </a>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h1>Eat Fresh.<br>Live Green.</h1>
+            <p>
+                Enjoy delicious plant-based meals made with
+                fresh vegetables and natural ingredients.
+            </p>
+            <a href="#menu" class="btn">Explore Menu</a>
+        </div>
+
+        <div class="hero-image">
+            🥗
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <h2>Our Vegan Menu</h2>
+        <p class="subtitle">Fresh food made with love!</p>
+
+        <!-- Category Buttons -->
+        <div class="filters">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Bowls">Bowls</button>
+            <button class="filter-btn" data-category="Mains">Main Course</button>
+            <button class="filter-btn" data-category="Drinks">Drinks</button>
+        </div>
+
+        <!-- Food Items Appear Here -->
+        <div class="menu-container" id="menu-list"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="about-image">🌱</div>
+
+        <div class="about-text">
+            <h2>About Green Leaf</h2>
+            <p>
+                Green Leaf is a vegan restaurant that believes
+                healthy food can also be delicious.
+                We prepare fresh plant-based meals using
+                natural ingredients.
+            </p>
+            <p>
+                Our mission is to promote healthy eating
+                and a greener lifestyle.
+            </p>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Section -->
+    <section class="cart-section" id="cart">
+        <h2>Your Shopping Cart</h2>
+
+        <div id="cart-items">
+            Your cart is empty.
+        </div>
+
+        <h3>Total: <span id="cart-total">₹0</span></h3>
+
+        <button class="btn" id="checkout-btn">
+            Place Order
+        </button>
+
+        <p id="order-message"></p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <h2>Contact Us</h2>
+
+        <p>📍 Location: Green Street, India</p>
+        <p>📞 Phone: +91 9876543210</p>
+        <p>✉ Email: greenleaf@example.com</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Green Leaf Vegan Restaurant</p>
+        <p>Made with 💚 for a healthier planet.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
