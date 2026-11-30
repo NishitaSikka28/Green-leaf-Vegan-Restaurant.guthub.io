@@ -10,7 +10,7 @@ const menuItems=[
  {id:9,name:"Roasted Veggie Wrap",category:"Mains",price:229,tag:"On-the-go",description:"Roasted seasonal veg, greens & herby hummus.",image:"https://images.unsplash.com/photo- wrap?auto=format&fit=crop&w=900&q=80"}
 ];
 // Replace the last photo with a known-good wrap image URL
-menuItems[8].image="https://images.unsplash.com/photo-1621996346565-e3omm0b8f2?auto=format&fit=crop&w=900&q=80";
+menuItems[8].image="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80";
 let cart=JSON.parse(localStorage.getItem("greenleaf-cart")||"{}");
 const menuList=document.getElementById("menu-list");
 const cartItems=document.getElementById("cart-items");
