@@ -1,115 +1,64 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Green Leaf - Vegan Restaurant</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173f2b">
+  <meta name="description" content="Fresh, feel-good plant-based food at Green Leaf.">
+  <title>Green Leaf — Fresh food, feel-good living</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Green Leaf home"><span class="brand-mark">✳</span><span>greenleaf<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#menu">Our menu</a><a href="#story">Our story</a><a href="#contact">Contact</a>
+    </nav>
+    <a href="#cart" class="header-cart"><span>Bag</span><span class="cart-count" id="cart-count">0</span></a>
+  </header>
 
-    <!-- Navigation Bar -->
-    <header>
-        <div class="logo">🌿 Green Leaf</div>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#menu">Menu</a>
-            <a href="#about">About Us</a>
-            <a href="#contact">Contact</a>
-        </nav>
-
-        <a href="#cart" class="cart-link">
-            🛒 Cart (<span id="cart-count">0</span>)
-        </a>
-    </header>
-
-    <!-- Home Section -->
+  <main>
     <section class="hero" id="home">
-        <div class="hero-text">
-            <h1>Eat Fresh.<br>Live Green.</h1>
-            <p>
-                Enjoy delicious plant-based meals made with
-                fresh vegetables and natural ingredients.
-            </p>
-            <a href="#menu" class="btn">Explore Menu</a>
-        </div>
-
-        <div class="hero-image">
-            🥗
-        </div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> PLANT-BASED · MADE WITH LOVE</p>
+        <h1>Good food.<br><em>Good mood.</em></h1>
+        <p class="hero-description">A little greener, a lot tastier. Nourishing bowls, soulful plates and fresh sips made from ingredients that make you feel good.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#menu">Explore the menu <span>↗</span></a><a class="text-link" href="#story">Our little story <span>→</span></a></div>
+        <div class="hero-note"><span class="note-icon">✦</span><span>Fresh ingredients, always.<br><b>100% plant-powered.</b></span></div>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=85" alt="Fresh colorful vegan salad bowl">
+        <div class="photo-sticker"><span>Eat well</span><span>♡</span><span>Live well</span></div>
+        <div class="hero-caption"><span>01 / FRESHLY PREPARED</span><span>Nature on your plate</span></div>
+      </div>
     </section>
 
-    <!-- Menu Section -->
-    <section class="menu-section" id="menu">
-        <h2>Our Vegan Menu</h2>
-        <p class="subtitle">Fresh food made with love!</p>
+    <section class="promise-strip"><div><span>✳</span> Fresh & wholesome</div><div><span>✳</span> 100% plant-based</div><div><span>✳</span> Made with intention</div><div><span>✳</span> Feel-good food</div></section>
 
-        <!-- Category Buttons -->
-        <div class="filters">
-            <button class="filter-btn active" data-category="All">All</button>
-            <button class="filter-btn" data-category="Bowls">Bowls</button>
-            <button class="filter-btn" data-category="Mains">Main Course</button>
-            <button class="filter-btn" data-category="Drinks">Drinks</button>
-        </div>
-
-        <!-- Food Items Appear Here -->
-        <div class="menu-container" id="menu-list"></div>
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading"><div><p class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</p><h2>Made fresh.<br><em>Made for you.</em></h2></div><p class="section-intro">Colourful, comforting and completely plant-powered. Find your new favourite.</p></div>
+      <div class="filters" role="group" aria-label="Filter menu">
+        <button class="filter-btn active" data-category="All">Everything</button><button class="filter-btn" data-category="Bowls">Bowls</button><button class="filter-btn" data-category="Mains">Mains</button><button class="filter-btn" data-category="Drinks">Drinks</button>
+      </div>
+      <div class="menu-container" id="menu-list" aria-live="polite"></div>
     </section>
 
-    <!-- About Section -->
-    <section class="about-section" id="about">
-        <div class="about-image">🌱</div>
-
-        <div class="about-text">
-            <h2>About Green Leaf</h2>
-            <p>
-                Green Leaf is a vegan restaurant that believes
-                healthy food can also be delicious.
-                We prepare fresh plant-based meals using
-                natural ingredients.
-            </p>
-            <p>
-                Our mission is to promote healthy eating
-                and a greener lifestyle.
-            </p>
-        </div>
+    <section class="story-section" id="story">
+      <div class="story-image"><img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1000&q=85" alt="Fresh greens and vegetables ready to be prepared"></div>
+      <div class="story-copy"><p class="eyebrow">OUR LITTLE GREEN CORNER</p><h2>Eating well<br>should feel <em>easy.</em></h2><p>We believe good food can be kind to you and the planet. That's why we bring together vibrant veggies, honest ingredients and a whole lot of heart in every plate.</p><p>Whether you're a lifelong plant lover or just curious, there's a seat at our table for you.</p><a class="text-link" href="#contact">Come say hello <span>→</span></a></div>
     </section>
 
-    <!-- Shopping Cart Section -->
-    <section class="cart-section" id="cart">
-        <h2>Your Shopping Cart</h2>
-
-        <div id="cart-items">
-            Your cart is empty.
-        </div>
-
-        <h3>Total: <span id="cart-total">₹0</span></h3>
-
-        <button class="btn" id="checkout-btn">
-            Place Order
-        </button>
-
-        <p id="order-message"></p>
+    <section class="cart-section section-wrap" id="cart">
+      <div class="section-heading cart-heading"><div><p class="eyebrow">YOUR GOODNESS, GATHERED</p><h2>Your <em>basket.</em></h2></div><p class="section-intro">Everything you've been craving, all in one place.</p></div>
+      <div class="cart-layout"><div class="cart-items" id="cart-items"><div class="empty-cart"><span>🥬</span><p>Your basket is looking a little leafy-empty.</p><a href="#menu" class="text-link">Find something delicious →</a></div></div><aside class="cart-summary"><h3>Order summary</h3><div class="summary-row"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div><div class="summary-row"><span>Delivery</span><span class="free-delivery">Calculated at checkout</span></div><div class="summary-total"><span>Total</span><strong id="cart-total">₹0</strong></div><button class="button button-primary checkout-btn" id="checkout-btn">Place my order <span>→</span></button><p class="checkout-note">A little love in every bite ♡</p><p id="order-message" role="status"></p></aside></div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="contact-section" id="contact">
-        <h2>Contact Us</h2>
-
-        <p>📍 Location: Green Street, India</p>
-        <p>📞 Phone: +91 9876543210</p>
-        <p>✉ Email: greenleaf@example.com</p>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Green Leaf Vegan Restaurant</p>
-        <p>Made with 💚 for a healthier planet.</p>
-    </footer>
-
-    <script src="script.js"></script>
-
+    <section class="contact-section" id="contact"><div class="contact-inner"><p class="eyebrow">LET'S MAKE YOUR DAY GREENER</p><h2>Come hungry.<br><em>Leave happy.</em></h2><p>Questions, kind words, or just want to talk plants? We'd love to hear from you.</p><a class="button button-light" href="mailto:hello@greenleaf.example">Say hello <span>↗</span></a></div><div class="contact-leaf">✳</div></section>
+  </main>
+  <footer><a class="brand brand-footer" href="#home"><span class="brand-mark">✳</span><span>greenleaf<span class="brand-dot">.</span></span></a><span>Fresh food, feel-good living.</span><span>© 2026 Green Leaf · Made with love & plants</span></footer>
+  <script src="script.js"></script>
 </body>
 </html>
